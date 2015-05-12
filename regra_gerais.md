@@ -21,3 +21,7 @@ As fichas de cada jogador somente saem quando os dados formam:
 * o jogador das fichas sobrepostas perde a vez de jogar na rodada que foi morto
 
 
+## Montando fichas
+
+* quando existe sobreposição de fichas de mesmo jogador, tem se a condição de "montar fichas"
+* estas fichas caminharão juntas até o final, seja a entrada na casa final ou morte por caveira ou adversário
