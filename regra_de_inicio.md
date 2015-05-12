@@ -1,4 +1,4 @@
-# Definindo o jogador inicial
+# Regras de início do jogo
 
 ## Definindo o jogador inicial
 
