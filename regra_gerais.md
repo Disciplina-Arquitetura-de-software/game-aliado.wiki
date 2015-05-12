@@ -12,10 +12,12 @@ As fichas de cada jogador somente saem quando os dados formam:
 
 ## Caveira
 
-* ficha foi para caveira na jogada, retorna a ficha para a base
+* as fichas se forem para casa da caveira numa jogada, retornam à base
 
 
 ## Matando o adversário
 
-* uma vez que as fichas se sobrepõe em uma casa, as fichas que estavam nesta são consideradas mortas (retornam a base do jogador), e o jogador perde a vez na rodada
+* quando existe sobreposição de fichas de jogadores diferentes, tem se a condição de morte para as fichas que serão sobrepostas
+* o jogador das fichas sobrepostas perde a vez de jogar na rodada que foi morto
+
 
