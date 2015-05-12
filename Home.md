@@ -16,3 +16,5 @@
 * Região final
 * Jogador
 * Equipe
+
+![Tabuleiro do aliado](http://4.bp.blogspot.com/--msd6tyaz68/U-KlbwyHdJI/AAAAAAAAbF4/iHiBiVDzDMk/s1600/Aliado+2.JPG)
