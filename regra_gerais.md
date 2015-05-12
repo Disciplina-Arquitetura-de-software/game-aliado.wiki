@@ -1,5 +1,11 @@
 # Regras gerais - como jogar
 
+## Dados
+* 1 e 1
+* 6 e 6 
+* 6 e ?
+* 1 e 2
+
 ## Saída das fichas
 
 As fichas de cada jogador somente saem quando os dados formam:
