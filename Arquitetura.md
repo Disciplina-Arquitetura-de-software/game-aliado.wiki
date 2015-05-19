@@ -13,17 +13,15 @@ Ainda não foi definido.
 ## Avaliação de tecnologias
 
 1. Java + Tomcat (JSF)
-* Java 8
-* Apache Tomcat 8
-* Eclipse Luna
-* Maven 3
-
+    * Java 8
+    * Apache Tomcat 8
+    * Eclipse Luna
+    * Maven 3
 2. Java + Glassfish
-* Java 8
-* Glassfish 4.1
-* Eclipse Luna
-* Eclipse plugin 
-
+    * Java 8
+    * Glassfish 4.1
+    * Eclipse Luna
+    * Eclipse plugin 
 3. Javascript + Apache
-* Javascript 8 Google
-* Node.js
+    * Javascript 8 Google
+    * Node.js
