@@ -1,5 +1,8 @@
 # Arquitetura
 
+![Arquitetura inicial](http://diatinf.ifrn.edu.br/lib/exe/fetch.php?media=corpodocente:minora:images:games:aliado:arquitetura.jpg)
+
+
 ## GUI
 
 Ainda não foi definido.
