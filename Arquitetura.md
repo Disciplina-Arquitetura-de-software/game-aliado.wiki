@@ -39,12 +39,10 @@ Ainda não foi definido.
     * Observações
         * Próprio node.js é um servidor
         * Precisamos de mais detalhes sobre teste unitário
-4. PHP + Cake 3 + phpUnit
+4. PHP + CakePHP 3 + phpUnit
     * Tecnologias
+        * Apache 2.4.10 (com extensões ativas: Intl, mbString)
         * PHP 5.6.3
-        * Cake 2.4.10
-        * Apache 2.0
-        * Intl
-        * mbString
+        * CakePHP 3.0.5
     * Observações
         * Precisamos de mais detalhes sobre teste unitário
