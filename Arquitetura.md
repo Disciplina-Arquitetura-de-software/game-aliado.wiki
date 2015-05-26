@@ -1,11 +1,19 @@
 # Arquitetura
 
+A macro arquitetura é composta por 2 componentes, uma interface com o usuário e o servidor. A comunicação entre estes será por webservice rest.
+
+1. Interface com o usuário: componente da arquitetura responsável apenas pela interação com o usuário.
+
+2. Servidor: componente da arquitetura responsável pela computação das regras do jogo.
+
 ![Arquitetura inicial](http://diatinf.ifrn.edu.br/lib/exe/fetch.php?media=corpodocente:minora:images:games:aliado:arquitetura.jpg)
 
 
-## GUI
+## Interface com o usuário
 
-Ainda não foi definido.
+Podem ser de vários tipos/tecnologias e por conta disso que não conterá regras a serem implementadas.
+
+Ainda não foi definido por enquanto quais serão as tecnologias.
 
 
 # Servidor
@@ -18,12 +26,14 @@ Ainda não foi definido.
         * Apache Tomcat 8
         * Eclipse Luna
         * Maven 3
-        * Jersey 1.19
+        * ABANDONADO Jersey 1.19
+        * JUnit 4
     * Observações
-        * Problema com a instalação da biblioteca Jersey
+        * ABANDONADO Problema com a instalação da biblioteca Jersey
         * Sugestão, fazer somente com o Servlet e (des)serrazinado objetos JSON/Java
         * Precisamos de mais detalhes sobre teste unitário
-2. Java + Glassfish + jUnit 4
+        * Não foi feito o teste unitário da URL
+2. ABANDONADO Java + Glassfish + jUnit 4
     * Tecnologias
         * Oracle Java JDK 8
         * Glassfish 4.1
