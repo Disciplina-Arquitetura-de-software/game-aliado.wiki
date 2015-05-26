@@ -30,7 +30,7 @@ Ainda não foi definido por enquanto quais serão as tecnologias.
         * JUnit 4
     * Observações
         * ABANDONADO Problema com a instalação da biblioteca Jersey
-        * Sugestão, fazer somente com o Servlet e (des)serrazinado objetos JSON/Java
+        * Sugestão, fazer somente com o Servlet e (des)serializando objetos JSON/Java
         * Precisamos de mais detalhes sobre teste unitário
         * Não foi feito o teste unitário da URL
 2. ABANDONADO Java + Glassfish + jUnit 4
