@@ -56,3 +56,4 @@ Ainda não foi definido por enquanto quais serão as tecnologias.
         * CakePHP 3.0.5
     * Observações
         * Precisamos de mais detalhes sobre teste unitário
+        * UnitTesting: [@icaroscherma/arqsoft_extras/README.md](https://github.com/icaroscherma/arqsoft_extras/blob/master/README.md)
