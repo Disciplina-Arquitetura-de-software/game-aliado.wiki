@@ -62,7 +62,7 @@ Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas 
     * Observações
         * Próprio node.js é um servidor
         * Precisamos de mais detalhes sobre teste unitário
-4. ABANDONADO PHP + CakePHP 3 + phpUnit
+4. PHP + CakePHP 3 + phpUnit
     * Tecnologias
         * Apache 2.4.10 (com extensões ativas: Intl, mbString)
         * PHP 5.6.3
