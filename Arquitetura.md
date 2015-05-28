@@ -50,7 +50,7 @@ Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas 
         * Eclipse plugin 
     * Observações
         * Se aplica as mesmas situações de Java + Apache Tomcat
-3. Javascript + Jasmine
+3. Javascript (NodeJS)
     * Tecnologias
         * Javascript 8 Google
         * Node.js e NPM
