@@ -9,16 +9,25 @@ A macro arquitetura é composta por 2 componentes, uma interface com o usuário 
 ![Arquitetura inicial](http://diatinf.ifrn.edu.br/lib/exe/fetch.php?media=corpodocente:minora:images:games:aliado:arquitetura.jpg)
 
 
+## Comunicação entre componentes
+
+A comunicação será webservice rest por meio do protocolo HTTP.
+Webservice e protocolo HTTP para permitir a comunicação via internet e permissividade dos diversos firewalls.
+
+Rest ao invés de SOAP para permitir maior flexibilidade na troca de mensagens pelas tecnologias envolvidas.
+Flexibilidade para a definição no servidor e no consumo no clinete da API.
+
+
 ## Interface com o usuário
 
-Podem ser de vários tipos/tecnologias e por conta disso que não conterá regras a serem implementadas.
+Podem ser de vários tipos/tecnologias e por conta disso que não conterá regras a serem implementadas neste macro componente.
 
-Ainda não foi definido por enquanto quais serão as tecnologias.
+Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas neste componente.
 
 
-# Servidor
+## Servidor
 
-## Avaliação de tecnologias
+### Avaliação de tecnologias
 
 1. Java + Apache Tomcat (JSF) + jUnit 4
     * Tecnologias
@@ -44,12 +53,16 @@ Ainda não foi definido por enquanto quais serão as tecnologias.
 3. Javascript + Jasmine
     * Tecnologias
         * Javascript 8 Google
-        * Node.js
-        * express
+        * Node.js e NPM
+        * Express
+        * Mocha
+        * Supertest
+        * JSHint e JSCS
+        * Should JS
     * Observações
         * Próprio node.js é um servidor
         * Precisamos de mais detalhes sobre teste unitário
-4. PHP + CakePHP 3 + phpUnit
+4. ABANDONADO PHP + CakePHP 3 + phpUnit
     * Tecnologias
         * Apache 2.4.10 (com extensões ativas: Intl, mbString)
         * PHP 5.6.3
