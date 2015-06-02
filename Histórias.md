@@ -1,8 +1,4 @@
-# Arquitetura de Software
-
-## Definições do jogo “Aliado”
-
-### Função
+# Histórias de usuário
 - _Eu_ __como__ _Jogador_ __quero__:
 	- Jogar dados __para__ definir jogador inicial
 	- Jogar dados __para__ mover as fichas
