@@ -75,13 +75,10 @@ Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas 
 
 #### Método
 
-1. A equipe levantou as tecnologias conhecidas ou já utilizadas pelos membros;
-
-2. Uma rodada de apresentações com um projeto exemplo contendo webservice rest e teste unitário;
-
-3. Levantamento de variáveis para avaliação das tecnologias;
-
-4. A partir destas variáveis a equipe votaria na(s) tecnologia(s) escolhida(s).
+ 1. A equipe levantou as tecnologias conhecidas ou já utilizadas pelos membros;
+ 2. Uma rodada de apresentações com um projeto exemplo contendo webservice rest e teste unitário;
+ 3. Levantamento de variáveis para avaliação das tecnologias;
+ 4. A partir destas variáveis a equipe votaria na(s) tecnologia(s) escolhida(s).
 
 ### Variáveis e votação
 
@@ -94,6 +91,6 @@ _Variáveis_
  * Tempo e curva de tempo de aprendizagem da tecnologia.
 
 _Votação_
-1. Node.js 7 votos
-2. Java + Tomcat 4 votos
-3. CakePHP 3 votos
+ 1. Node.js 7 votos
+ 2. Java + Tomcat 4 votos
+ 3. CakePHP 3 votos
