@@ -70,3 +70,30 @@ Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas 
     * Observações
         * Precisamos de mais detalhes sobre teste unitário
         * UnitTesting: [@icaroscherma/arqsoft_extras/README.md](https://github.com/icaroscherma/arqsoft_extras/blob/master/README.md)
+
+### Racionalização
+
+#### Método
+
+1. A equipe levantou as tecnologias conhecidas ou já utilizadas pelos membros;
+
+2. Uma rodada de apresentações com um projeto exemplo contendo webservice rest e teste unitário;
+
+3. Levantamento de variáveis para avaliação das tecnologias;
+
+4. A partir destas variáveis a equipe votaria na(s) tecnologia(s) escolhida(s).
+
+### Variáveis e votação
+
+_Variáveis_
+ * Experiência da equipe na tecnologia;
+ * Motivação para conhecer nova tecnologia;
+ * Tempo de desenvolvimento do projeto: 15 semanas, 3 horas/semana;
+ * Ranking de tecnologias utilizadas por empresas;
+ * Tecnologias de referência nas avaliações de concursos públicos;
+ * Tempo e curva de tempo de aprendizagem da tecnologia.
+
+_Votação_
+1. Node.js 7 votos
+2. Java + Tomcat 4 votos
+3. CakePHP 3 votos
