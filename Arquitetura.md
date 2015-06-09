@@ -62,7 +62,7 @@ Ainda não foi definido por enquanto quais serão as tecnologias a serem usadas 
     * Observações
         * Próprio node.js é um servidor
         * Precisamos de mais detalhes sobre teste unitário
-        * Unit Testing: [Yuri Calistrato](http://www.clock.co.uk/blog/tools-for-unit-testing-and-quality-assurance-in-node-js)
+        * [Tutorial sobre TDD e nodejs](http://www.clock.co.uk/blog/tools-for-unit-testing-and-quality-assurance-in-node-js)
 4. PHP + CakePHP 3 + phpUnit
     * Tecnologias
         * Apache 2.4.10 (com extensões ativas: Intl, mbString)
