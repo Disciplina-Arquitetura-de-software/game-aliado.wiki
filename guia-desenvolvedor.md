@@ -12,7 +12,12 @@ O que fazer para iniciar o desenvolvimento neste projeto:
 6. Clonar o repositório de código do projeto: ```git clone https://github.com/Disciplina-Arquitetura-de-software/game-aliado.git```
 8. Baixar os pacotes necessários para executar o projeto: ```npm run-script inicialize```
 9. Agora pode se divertir codificando :D
-10. Para iniciar o servidor ```npm run-script servidor-inicie``` 
+
+## Testando o ambiente
+
+1. Iniciar o servidor, em um terminal (1) executar ```npm run-script servidor-inicie```
+2. Testar o código-fonte, em um terminal (2) executar  ```npm test```
+
  
 ## Como trabalhar com o GIT
 
