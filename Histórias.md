@@ -15,6 +15,8 @@
    * (História-Jogador-13) Salvar o jogo __para__ poder continuar em outro momento
    * (História-Jogador-14) Escolher o lugar do tabuleiro __para__ ter meu lugar favorito reservado
    * ~~(História-Jogador-15) Finalizar jogo __para__ encerrar partipa __porque__ não desejo mais jogar~~
+   * (História-Jogador-16) Saber quais os tabuleiros que aguardam jogadores __para__ escolher um e solicitar minha inscrição
+   * (História-Jogador-17) Desistir da partida __porque__ não quero mais jogar
 
 
-_Last change: 2015-06-02 01:41 pm (GMT-3)_
+_Last change: 2015-07-14 13:14 pm (GMT-3)_
