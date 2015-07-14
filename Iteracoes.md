@@ -21,7 +21,7 @@
 
 ### Histórias
 
- - História-Jogador-01 : Jogar dados para definir jogador inicial
+ - História-Jogador-01 : Jogar dados para definir jogador inicial (#15 #18 #19 #20 #22)
  - História-Jogador-02 : Jogar dados para mover as fichas
  - História-Jogador-03 : Mover fichas para tentar ganhar o jogo
  - História-Jogador-04 : Saber quais fichas podem ser movidas para escolher quais mover
