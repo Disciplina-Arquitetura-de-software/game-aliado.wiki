@@ -25,6 +25,6 @@
  - História-Jogador-02 : Jogar dados para mover as fichas
  - História-Jogador-03 : Mover fichas para tentar ganhar o jogo
  - História-Jogador-04 : Saber quais fichas podem ser movidas para escolher quais mover
- - História-Jogador-08 : Saber a definição do jogador inicial para ter ciência
+ - História-Jogador-08 : Saber a definição do jogador inicial para ter ciência ([#12](../issues/12))
  - História-Jogador-09 : Me inscrever no tabuleiro para poder participar do jogo
  - História-Jogador-11 : Iniciar o jogo para me divertir
