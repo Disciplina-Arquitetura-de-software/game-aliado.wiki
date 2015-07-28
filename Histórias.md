@@ -1,4 +1,7 @@
 # Histórias de usuário
+
+[[images/guia-historias.jpg]]
+
  - _Eu_ __como__ _Jogador_ __quero__:
    * (História-Jogador-01) Jogar dados __para__ definir jogador inicial
    * (História-Jogador-02) Jogar dados __para__ mover as fichas
@@ -19,4 +22,3 @@
    * (História-Jogador-17) Desistir da partida __porque__ não quero mais jogar
 
 
-_Last change: 2015-07-14 13:14 pm (GMT-3)_
