@@ -10,12 +10,13 @@ O que fazer para iniciar o desenvolvimento neste projeto:
 4. Testar a instalação do npm: ```npm --version```
 5. Instalar o Git (existem diversos softwares para isso, eu prefiro o utilitário de linha de comando [https://git-scm.com](https://git-scm.com))
 6. Clonar o repositório de código do projeto: ```git clone https://github.com/Disciplina-Arquitetura-de-software/game-aliado.git```
-8. Baixar os pacotes necessários para executar o projeto: ```npm run-script inicialize```
-9. Agora pode se divertir codificando :D
+8. Instalar o nodemon ```npm install nodemon -g```
+9. Baixar os pacotes necessários para executar o projeto: ```npm install```
+10. Agora pode se divertir codificando :D
 
 ## Testando o ambiente
 
-1. Iniciar o servidor, em um terminal (1) executar ```npm run-script servidor-inicie```
+1. Iniciar o servidor, em um terminal (1) executar ```npm run-script servidor```
 2. Testar o código-fonte, em um terminal (2) executar  ```npm test```
 
  
